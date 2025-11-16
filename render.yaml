@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: mi-ecommerce-php
+    env: php
+    region: oregon
+    plan: free
+    buildCommand: echo "No build needed"
+    startCommand: php -S 0.0.0.0:$PORT -t public
+    healthCheckPath: /index.php
